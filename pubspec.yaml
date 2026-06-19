@@ -1,7 +1,7 @@
 name: seika
 description: Smart inpainting for Flutter. Routes automatically between
   PatchMatch and LaMa neural based on mask complexity analysis.
-version: 0.0.1
+version: 0.1.0
 homepage: https://github.com/gearscrafter/seika
 repository: https://github.com/gearscrafter/seika
 issue_tracker: https://github.com/gearscrafter/seika/issues
