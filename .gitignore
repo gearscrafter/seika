@@ -1,0 +1,68 @@
+# Dart/Flutter
+.dart_tool/
+.flutter/
+build/
+coverage/
+*.g.dart
+pubspec.lock
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.atom/
+.classpath
+.c9/
+*.launch
+.metadata
+.packages
+.pub-cache/
+.pub/
+
+# CI/CD
+.github/workflows/
+
+# Temporary files
+*.tmp
+*.bak
+.env
+*.lock
+
+# Flutter generated files
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+.packages
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Podfile.lock
+
+# Android
+android/.gradle/
+android/captures/
+android/local.properties
+
+# Xcode
+*.xcworkspace
+!default.xcworkspace
+DerivedData/
+*.moved-aside
+*.pyc
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate

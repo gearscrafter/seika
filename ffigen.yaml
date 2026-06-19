@@ -1,0 +1,18 @@
+# Bindings written manually — do not run ffigen
+name: SeikaBindings
+description: |
+  Bindings for `src/seika.h`.
+
+  Regenerate bindings with `dart run ffigen --config ffigen.yaml`.
+output: 'lib/seika_bindings_generated.dart'
+headers:
+  entry-points:
+    - 'src/seika.h'
+  include-directives:
+    - 'src/seika.h'
+compiler-opts:
+  - "-IC:/PROGRA~1/LLVM/lib/clang/22/include"
+ffi-native:
+comments:
+  style: any
+  length: full

@@ -1,0 +1,62 @@
+name: seika
+description: Smart inpainting for Flutter. Routes automatically between
+  PatchMatch and LaMa neural based on mask complexity analysis.
+version: 0.0.1
+homepage: https://github.com/gearscrafter/seika
+repository: https://github.com/gearscrafter/seika
+issue_tracker: https://github.com/gearscrafter/seika/issues
+
+topics:
+  - image
+  - inpainting
+  - machine-learning
+  - onnx
+  - computer-vision
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Native build
+  code_assets: ^1.0.0
+  hooks: ^1.0.0
+  native_toolchain_c: ^0.17.4
+  ffi: ^2.1.4
+  logging: ^1.3.0
+
+  # Neural engine
+  onnxruntime_v2: ^1.23.2
+
+  image: ^4.2.0
+
+  # Model management
+  http: ^1.2.0
+  path_provider: ^2.1.0
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  ffigen: ^20.1.1
+  flutter_lints: ^6.0.0
+  test: ^1.26.2
+
+ffigen:
+  name: SeikaBindings
+  description: 'FFI bindings for seika C library'
+  output: 'lib/seika_bindings_generated.dart'
+  headers:
+    entry-points:
+      - 'src/seika.h'
+    include-directives:
+      - 'src/seika.h'
+  compiler-opts:
+    - '-DSEIKA_EXPORT='
+  preamble: |
+    // ignore_for_file: always_specify_types
+    // ignore_for_file: camel_case_types
+    // ignore_for_file: non_constant_identifier_names
